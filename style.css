@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; margin: 3rem;
+ background: #eef5fa; color: #18304b; }
+main { max-width: 680px; margin: auto; }
+button { padding: 10px 16px; cursor: pointer; }
